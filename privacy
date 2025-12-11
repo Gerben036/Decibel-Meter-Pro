@@ -1,103 +1,76 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>Privacy Policy - Decibel Meter Pro</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-</head>
-<body style="font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px;">
-  <h1>Privacy Policy - Decibel Meter Pro</h1>
-  <p><strong>Last updated:</strong> [fill in date]</p>
-  <p><strong>Developer:</strong> Gerben036</p>
+# **Privacy Policy – Decibel Meter Pro**
 
-  <h2>1. Introduction</h2>
-  <p>
-    Decibel Meter Pro (“the App”) is a sound level measurement tool that uses the device’s microphone 
-    to display real-time decibel values. This Privacy Policy explains how the App handles user data and 
-    what information is or is not collected. By using the App, you agree to the terms in this Privacy Policy.
-  </p>
+**Last updated:** [11-DEC-2025]
 
-  <h2>2. Information We Do Not Collect</h2>
-  <p>Decibel Meter Pro does <strong>not</strong> collect or store any personal data. Specifically, the App does not:</p>
-  <ul>
-    <li>Collect or store audio recordings</li>
-    <li>Collect or store personal information</li>
-    <li>Track user identity</li>
-    <li>Access files, photos, videos, contacts, or location</li>
-    <li>Transmit any data to external servers</li>
-  </ul>
-  <p>All sound processing happens locally on your device only.</p>
+## 1. Introduction
 
-  <h2>3. Microphone Access</h2>
-  <p>
-    The App accesses the device microphone solely to analyze the surrounding sound level (in decibels).
-    No audio is recorded, saved, or transmitted. No audio leaves your device at any moment. 
-    The microphone is used strictly for measuring decibel values in real time.
-  </p>
+Decibel Meter Pro (“the App”) is a sound level measurement tool that uses the device’s microphone to display real-time decibel values. This Privacy Policy explains how the App handles user data and what information is or is not collected.
 
-  <h2>4. Temporary Measurement Data</h2>
-  <p>
-    If you choose to save measurements inside the App:
-  </p>
-  <ul>
-    <li>These items are stored temporarily within the App</li>
-    <li>The list is automatically cleared when the App is closed</li>
-    <li>The data never leaves your device</li>
-    <li>Exporting measurements requires explicit user action (and may require viewing a rewarded advertisement)</li>
-  </ul>
-  <p>No temporary data is linked to any user identity.</p>
+## 2. Information We Do Not Collect
 
-  <h2>5. Advertising (Google AdMob)</h2>
-  <p>
-    The App uses Google AdMob to display advertisements. AdMob may collect non-personal usage data, such as:
-  </p>
-  <ul>
-    <li>Device type</li>
-    <li>Approximate location (coarse, non-GPS)</li>
-    <li>Advertising identifiers</li>
-    <li>General app interaction data</li>
-  </ul>
-  <p>
-    This is controlled by Google and subject to Google’s privacy policies:
-    <br />
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-      https://policies.google.com/privacy
-    </a>
-  </p>
-  <p>
-    The App itself does not collect or store advertising data.
-  </p>
+The App does **not** collect or store any personal data. Specifically, the App does not:
 
-  <h2>6. Third-Party Services</h2>
-  <p>The App uses the following third-party service:</p>
-  <h3>Google AdMob</h3>
-  <p>
-    Used to display banner ads, interstitial ads, and rewarded ads. Google may use cookies or similar technologies 
-    to personalize ads.
-  </p>
+* Record or store audio
+* Collect personal information
+* Track user identity
+* Access photos, files, contacts, videos, or location
+* Transmit any data to external servers
 
-  <h2>7. Children’s Privacy</h2>
-  <p>
-    The App is not directed at children under the age of 13. No personal data is collected or stored 
-    from any user.
-  </p>
+All audio processing happens locally on the device.
 
-  <h2>8. Data Security</h2>
-  <p>
-    Because the App does not collect or store personal data, the risk of exposure, misuse, or unauthorized 
-    access is minimized. Temporary measurement data is stored locally and removed automatically when the App exits.
-  </p>
+## 3. Microphone Access
 
-  <h2>9. Your Rights</h2>
-  <p>
-    Because no personal data is collected, typical data rights (such as access, correction, or deletion of data) 
-    do not apply. If you have questions or concerns, you may contact the developer.
-  </p>
+The App uses the microphone **only** to measure sound levels in real time.
+No audio is recorded, saved, transmitted, or shared.
 
-  <h2>10. Changes to This Privacy Policy</h2>
-  <p>
-    This Privacy Policy may be updated occasionally. Users are encouraged to review this page periodically 
-    for any changes. The updated version becomes effective immediately upon publication.
-  </p>
-</body>
-</html>
+## 4. Temporary Measurement Data
+
+If the user saves measurement results:
+
+* The data is stored only temporarily on the device
+* The list clears automatically when the App is closed
+* No data leaves the device
+* Exporting measurements requires explicit user action
+
+No measurement data is linked to any identity.
+
+## 5. Advertising (Google AdMob)
+
+The App uses Google AdMob to display advertisements.
+AdMob may collect non-personal usage data such as:
+
+* Device type
+* Coarse location
+* Advertising identifiers
+* General interaction data
+
+These processes follow Google's privacy policies:
+[https://policies.google.com/privacy](https://policies.google.com/privacy)
+
+The App itself does not collect or store advertising data.
+
+## 6. Third-Party Services
+
+The App uses the following service:
+
+* **Google AdMob** for banner, interstitial, and rewarded ads.
+
+## 7. Children’s Privacy
+
+The App is not directed at children under 13.
+No personal data is collected from any user.
+
+## 8. Data Security
+
+Because no personal information is collected or stored, the risk of misuse or unauthorized access is minimal.
+Temporary measurement data remains on the device and is deleted automatically upon app closure.
+
+## 9. Your Rights
+
+Since the App does not collect personal information, standard data rights (access, correction, deletion) do not apply.
+
+## 10. Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time.
+Users are encouraged to review the policy periodically for changes.
+Updates take effect when published
